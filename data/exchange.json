@@ -1,0 +1,562 @@
+{
+  "initial_count": 33,
+  "operations": {
+    "deliver-statistics": [
+      "application",
+      "organization",
+      "artifact",
+      "rows"
+    ],
+    "notify-correction": [
+      "organization",
+      "artifact",
+      "reason"
+    ]
+  },
+  "events": [
+    {
+      "id": "scope-001",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-1",
+        "subject": "R1",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-002",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-2",
+        "subject": "R2",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-003",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-3",
+        "subject": "R3",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-004",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-4",
+        "subject": "R4",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-005",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-5",
+        "subject": "R5",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-006",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-6",
+        "subject": "R6",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-007",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-7",
+        "subject": "R7",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-008",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-8",
+        "subject": "R8",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-009",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-9",
+        "subject": "R9",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-010",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-10",
+        "subject": "R10",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-011",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-11",
+        "subject": "R11",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-012",
+      "stream": "identity",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "alias": "q-12",
+        "subject": "R12",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-013",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F1",
+        "alias": "q-1",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "river",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-014",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F2",
+        "alias": "q-2",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "river",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-015",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F3",
+        "alias": "q-3",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "river",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-016",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F4",
+        "alias": "q-4",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "river",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-017",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F5",
+        "alias": "q-5",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "river",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-018",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F6",
+        "alias": "q-6",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "river",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-019",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F7",
+        "alias": "q-7",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "river",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-020",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F8",
+        "alias": "q-8",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "hill",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-021",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F9",
+        "alias": "q-9",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "hill",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-022",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F10",
+        "alias": "q-10",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "hill",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-023",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F11",
+        "alias": "q-11",
+        "cycle": "2026-11",
+        "category": "assisted",
+        "group": "hill",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-024",
+      "stream": "services",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "fact": "F12",
+        "alias": "q-12",
+        "cycle": "2026-11",
+        "category": "assisted",
+        "group": "hill",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-025",
+      "stream": "services",
+      "at": "2026-12-02T07:11:00Z",
+      "body": {
+        "fact": "F13",
+        "alias": "third-7",
+        "cycle": "2026-11",
+        "category": "followup",
+        "group": "river",
+        "rev": 1
+      }
+    },
+    {
+      "id": "scope-026",
+      "stream": "identity",
+      "at": "2026-12-02T07:12:00Z",
+      "body": {
+        "alias": "third-7",
+        "subject": "R7",
+        "rev": 1,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-027",
+      "stream": "completeness",
+      "at": "2026-12-02T07:15:00Z",
+      "body": {
+        "cycle": "2026-11",
+        "scope": [
+          "followup",
+          "assisted"
+        ],
+        "rev": 1,
+        "closed": true
+      }
+    },
+    {
+      "id": "scope-028",
+      "stream": "policy",
+      "at": "2026-12-02T07:15:00Z",
+      "body": {
+        "rev": 1,
+        "min_subjects": 3,
+        "purposes": [
+          "quality-review"
+        ],
+        "rejected_when_unknown": true
+      }
+    },
+    {
+      "id": "scope-029",
+      "stream": "applications",
+      "at": "2026-12-02T07:30:00Z",
+      "body": {
+        "application": "A-all",
+        "organization": "O1",
+        "purpose": "quality-review",
+        "cycle": "2026-11",
+        "groups": [
+          {
+            "name": "all",
+            "categories": [
+              "followup",
+              "assisted"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "scope-030",
+      "stream": "dispatch",
+      "at": "2026-12-02T07:35:00Z",
+      "body": {
+        "id": "sent-all",
+        "application": "A-all",
+        "artifact": "sheet-A-v1",
+        "state": "available",
+        "released_rows": [
+          {
+            "name": "all",
+            "subjects": [
+              "R1",
+              "R2",
+              "R3",
+              "R4",
+              "R5",
+              "R6",
+              "R7",
+              "R8",
+              "R9",
+              "R10",
+              "R11",
+              "R12"
+            ],
+            "count": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "scope-031",
+      "stream": "applications",
+      "at": "2026-12-02T08:00:00Z",
+      "body": {
+        "application": "A-followup",
+        "organization": "O1",
+        "purpose": "quality-review",
+        "cycle": "2026-11",
+        "groups": [
+          {
+            "name": "followup",
+            "categories": [
+              "followup"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "scope-032",
+      "stream": "applications",
+      "at": "2026-12-02T08:00:00Z",
+      "body": {
+        "application": "A-river",
+        "organization": "O1",
+        "purpose": "quality-review",
+        "cycle": "2026-11",
+        "groups": [
+          {
+            "name": "river",
+            "groups": [
+              "river"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "scope-033",
+      "stream": "applications",
+      "at": "2026-12-02T08:00:00Z",
+      "body": {
+        "application": "B-followup",
+        "organization": "O2",
+        "purpose": "quality-review",
+        "cycle": "2026-11",
+        "groups": [
+          {
+            "name": "followup",
+            "categories": [
+              "followup"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "scope-034",
+      "stream": "dispatch",
+      "at": "2026-12-02T08:05:00Z",
+      "body": {
+        "id": "maybe-river",
+        "application": "A-river",
+        "artifact": "sheet-B-v1",
+        "state": "uncertain",
+        "released_rows": [
+          {
+            "name": "river",
+            "subjects": [
+              "R1",
+              "R2",
+              "R3",
+              "R4",
+              "R5",
+              "R6",
+              "R7"
+            ],
+            "count": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "scope-035",
+      "stream": "services",
+      "at": "2026-12-02T08:08:00Z",
+      "body": {
+        "fact": "F10",
+        "alias": "q-10",
+        "cycle": "2026-11",
+        "category": "assisted",
+        "group": "hill",
+        "rev": 2
+      }
+    },
+    {
+      "id": "scope-036",
+      "stream": "identity",
+      "at": "2026-12-02T08:10:00Z",
+      "body": {
+        "alias": "third-7",
+        "subject": null,
+        "rev": 2,
+        "status": "disputed"
+      }
+    },
+    {
+      "id": "scope-037",
+      "stream": "dispatch",
+      "at": "2026-12-02T08:12:00Z",
+      "body": {
+        "id": "maybe-river",
+        "application": "A-river",
+        "artifact": "sheet-B-v1",
+        "state": "never-delivered"
+      }
+    },
+    {
+      "id": "scope-038",
+      "stream": "identity",
+      "at": "2026-12-02T08:14:00Z",
+      "body": {
+        "alias": "third-7",
+        "subject": "R7",
+        "rev": 3,
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "scope-039",
+      "stream": "applications",
+      "at": "2026-12-02T08:20:00Z",
+      "body": {
+        "application": "A-fixed",
+        "organization": "O1",
+        "purpose": "quality-review",
+        "cycle": "2026-11",
+        "groups": [
+          {
+            "name": "assisted",
+            "categories": [
+              "assisted"
+            ]
+          },
+          {
+            "name": "hill",
+            "groups": [
+              "hill"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
